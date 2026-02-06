@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <form id="form" onsubmit="getCityName(); return false">
+        <label for="enterCity">
+            City Name:
+            <br>
+            <br>
+            <input type="text" id="enterCity" required placeholder="Enter City">
+        </label>
+        <br>
+        <br>
+        <button>
+            Weather Check
+        </button>
+    </form>
+    <br>
+    <br>
+    <br>
+    <div id="output">
+        <div class="result">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
